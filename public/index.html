@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tranh Lai Lan - Tranh Phong Thuỷ & Mừng Thọ</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Tranh <span>Lai Lan</span></div>
+        <div class="contact-info" style="text-align: right;">
+            <div>Hotline: 0915.444.110</div>
+            <div style="font-size: 0.9rem; font-weight: normal; margin-top: 5px;">629 Quang Trung, Quyết Thắng, Thái Nguyên</div>
+        </div>
+    </header>
+
+    <section class="banner">
+        <h1>TRANH MỪNG THỌ - TRANH PHONG THỦY</h1>
+        <p>Ý nghĩa trường thọ – Hài hòa vượng khí. Tặng người thân, treo nhà đẹp – Sáng tâm an</p>
+    </section>
+
+    <div class="container">
+        <div class="categories">
+            <button class="btn-category active" onclick="filterProducts('all')">Tất cả</button>
+            <button class="btn-category" onclick="filterProducts('phong_thuy')">Tranh Phong Thuỷ</button>
+            <button class="btn-category" onclick="filterProducts('mung_tho')">Tranh Mừng Thọ</button>
+            <button class="btn-category" onclick="filterProducts('trang_tri')">Tranh Trang Trí</button>
+            <button class="btn-category" onclick="filterProducts('khung_tranh')">Khung tranh theo yêu cầu</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- Products will be injected here via JS -->
+        </div>
+        
+        <div class="pagination" id="pagination"></div>
+    </div>
+
+    <footer>
+        <div class="footer-col">
+            <h3>Tranh Lai Lan</h3>
+            <p>Nơi những bức tranh mừng thọ mạ vàng kể câu chuyện về lòng biết ơn.
+Và những bức tranh phong thủy gửi gắm mong cầu bình an, tài lộc.</p>
+                <p>🎁 Quà tặng người thân – Không chỉ là tranh, còn là tâm ý.</p>
+        </div>
+        <div class="footer-col">
+            <h3>Liên Hệ</h3>
+            <p>📍 Địa chỉ: 629 Quang Trung, Quyết Thắng, Thái Nguyên</p>
+            <p>📞 Điện thoại: 0915.444.110</p>
+            <p>✉️ Email: hongphuchuythai@gmail.com</p>
+        </div>
+        <div class="footer-col">
+            <h3>Kết Nối</h3>
+            <p>🌐 Website: www.tranhlailan.vn</p>
+            <p>📘 <a href="https://facebook.com" target="_blank">Fanpage Facebook</a></p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

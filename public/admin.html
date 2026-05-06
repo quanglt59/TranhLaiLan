@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Thêm Tranh Mới</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Admin <span>Panel</span></div>
+        <div class="contact-info"><a href="index.html" style="color:var(--primary-gold); text-decoration:none;">Về Trang Chủ</a></div>
+    </header>
+
+    <div class="container" style="display: flex; gap: 30px; flex-wrap: wrap;">
+        <div class="admin-form-container" style="flex: 1; min-width: 300px;">
+            <h2 id="formTitle" style="text-align: center; color: var(--dark-brown); margin-bottom: 30px;">Thêm Tranh Mới</h2>
+            <form id="addForm">
+                <input type="hidden" id="editId" name="editId" value="">
+                <div class="form-group">
+                    <label for="title">Tên tranh</label>
+                    <input type="text" id="title" name="title" required placeholder="Nhập tên tranh...">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Danh mục</label>
+                    <select id="category" name="category">
+                        <option value="phong_thuy">Tranh Phong Thuỷ</option>
+                        <option value="mung_tho">Tranh Mừng Thọ</option>
+                        <option value="trang_tri">Tranh Trang Trí</option>
+                        <option value="khung_tranh">Khung tranh theo yêu cầu</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="price">Giá bán</label>
+                    <input type="text" id="price" name="price" required placeholder="VD: 3,500,000 VNĐ">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Mô tả chi tiết</label>
+                    <textarea id="description" name="description" required placeholder="Nhập mô tả về bức tranh..."></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="images">Tải ảnh lên (Tối đa 7 ảnh - Bỏ trống nếu không muốn đổi ảnh)</label>
+                    <input type="file" id="images" name="images" multiple accept="image/*" max="7">
+                </div>
+
+                <div style="display: flex; gap: 10px;">
+                    <button type="submit" class="btn-submit" id="submitBtn">Lưu Tranh Mới</button>
+                    <button type="button" class="btn-submit" id="cancelEditBtn" style="background-color: #888; display: none;" onclick="cancelEdit()">Hủy</button>
+                </div>
+            </form>
+            <p id="statusMsg" style="text-align: center; margin-top: 15px; font-weight: bold;"></p>
+        </div>
+
+        <div class="admin-list-container" style="flex: 1; min-width: 300px; background: var(--white); padding: 30px; border-radius: 10px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border-top: 5px solid var(--primary-brown);">
+            <h2 style="text-align: center; color: var(--dark-brown); margin-bottom: 30px;">Danh sách tranh</h2>
+            <div id="adminProductList" style="display: flex; flex-direction: column; gap: 15px;">
+                <p>Đang tải dữ liệu...</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/admin.js"></script>
+</body>
+</html>
